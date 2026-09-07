@@ -1,0 +1,19 @@
+# Service de vision IronCore.
+#
+# opencv-python sert la webcam (indispensable quand le greffon Flutter
+# n'arrive pas a ouvrir la camera du poste).
+opencv-python>=4.10
+
+# pygrabber donne les vrais noms des webcams DirectShow, instantanement et
+# sans les ouvrir. Facultatif : sans lui, la detection retombe sur un
+# sondage des index, plus lent et anonyme.
+pygrabber>=0.2
+
+# Pillow et numpy sont partages par les deux modules.
+Pillow>=10.3
+numpy>=1.26,<2.1
+
+# Reconnaissance faciale (facultative : le service demarre sans, et se
+# limite alors a la webcam).
+insightface==0.7.3
+onnxruntime==1.19.2

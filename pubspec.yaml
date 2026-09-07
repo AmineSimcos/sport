@@ -1,0 +1,57 @@
+name: ironcore_gym
+description: "IronCore — Gestion de salle de sport & arts martiaux (Flutter Desktop)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Architecture
+  get: ^4.7.2
+
+  # Base de données locale (desktop)
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.0
+  path_provider: ^2.1.5
+
+  # UI
+  cupertino_icons: ^1.0.8
+  fl_chart: ^1.0.0
+  qr_flutter: ^4.1.0
+  data_table_2: ^2.5.16
+  window_manager: ^0.4.3
+  screen_retriever: ^0.2.0
+  flutter_svg: ^2.0.16
+
+  # Utilitaires
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  crypto: ^3.0.6
+  collection: ^1.19.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.3
+  file_picker: ^8.1.7
+  image: ^4.3.0
+  csv: ^6.0.0
+
+  # Caméra desktop (Face ID + scan QR webcam)
+  camera: ^0.11.0+2
+  camera_windows: ^0.2.6
+
+  # Impression cartes membres / tickets
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
