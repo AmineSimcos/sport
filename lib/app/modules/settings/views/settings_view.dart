@@ -49,7 +49,7 @@ class SettingsView extends GetView<SettingsController> {
           const SizedBox(height: 16),
           Expanded(
             child: Obx(
-              () => switch (controller.tab.value) {
+              () => switch (controller.tab.value as SettingsTab) {
                 SettingsTab.gym => const _GymTab(),
                 SettingsTab.faceId => const _FaceTab(),
                 SettingsTab.staff => const _StaffTab(),

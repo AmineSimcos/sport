@@ -74,7 +74,7 @@ class SubscriptionsView extends GetView<SubscriptionsController> {
             child: Obx(
               () => LoadingOverlay(
                 loading: controller.loading.value,
-                child: switch (controller.tab.value) {
+                child: switch (controller.tab.value as SubsTab) {
                   SubsTab.expiring => const _ExpiringTab(),
                   SubsTab.unpaid => const _UnpaidTab(),
                   SubsTab.all => const _HistoryTab(),
